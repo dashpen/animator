@@ -285,7 +285,6 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
 .hidden-tab { display: none; }
 .shader-editor {
   flex: 1; min-height: 0; display: flex; flex-direction: column;
-  color: #cfe3ff; font-size: 13px;
 }
 .shader-collapse { align-self: flex-end; }
 .shader-code-editor {
